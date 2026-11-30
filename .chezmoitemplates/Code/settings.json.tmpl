@@ -3,18 +3,17 @@ Extensions list :
     Delphi     : Pascal
     Go         : Go
     Groovy     : "Groovy Lint, Format and Fix"
-    Javascript : ESLint (needs a npm project with eslint installed)
+    Javascript : ESLint
     Markdown   : Markdown All in One, markdownlint
-    Python     : Python, autoDocstring, Ruff, Flake8
-    Rust       : rust-analyzer, crates
+    Python     : ty, Ruff, Python, autoDocstring
+    SQL        : Language PL/SQL
     Scripts    : Fish, ShellCheck, AHK++, PowerShell
     Others     : Even Better TOML, Rainbow CSV, XML, LaTeX Workshop
     Theme      : Material Icon Theme
-    Misc       : Unique Lines, bookmarks, Better Todo Tree, Git Graph, Highlight Bad Chars
+    Misc       : DupChecker, bookmarks, Better Todo Tree, Git Graph
 */
 {
     ///// General settings /////
-
     // Misc settings
     "chat.agent.enabled": false,
     "chat.disableAIFeatures": true,
@@ -90,9 +89,6 @@ Extensions list :
     "better-todo-tree.general.showActivityBarBadge": true,
     "better-todo-tree.general.tags": [ "BUG", "HACK", "FIXME", "TODO" ],
     "better-todo-tree.filtering.excludeGlobs": [ "**/sources/**", "node_modules" ],
-
-    // Highlight Bad Chars
-    "highlight-bad-chars.additionalUnicodeChars": [ "’" ],
 
     ///// Language specific settings /////
     {{- if eq .chezmoi.hostname "home-pc" }}
