@@ -2,7 +2,7 @@
 {{ if eq .chezmoi.hostname "home-pc" -}}
 editor = "flatpak run com.vscodium.codium --wait"
 {{ else -}}
-editor = "code --wait"
+editor = "codium --wait"
 {{ end -}}
 autocrlf = false
 

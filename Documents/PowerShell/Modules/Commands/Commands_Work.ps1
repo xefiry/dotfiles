@@ -87,7 +87,7 @@ function GIT_branch_log {
       $log_file = $log_file.Replace("$env:UserName/", '')
       $log_file = $log_file.Replace('/', '_')
       git log main^..$branch --name-status --decorate $args > $log_file
-      code $log_file
+      codium $log_file
     }
   }
 }
